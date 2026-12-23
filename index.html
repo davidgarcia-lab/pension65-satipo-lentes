@@ -1,0 +1,203 @@
+<!doctype html><html lang="es"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pensión 65 - Satipo | Consulta de lentes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef7f4;color:#102f38;font:16px system-ui,sans-serif;min-height:100svh}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;touch-action:manipulation}button{border:none;background:none;font-weight:650;border-radius:14px}button:active{transform:scale(.96)}[hidden]{display:none!important}
+header,main{width:min(92%,460px);margin:auto}header{display:flex;align-items:center;gap:10px;padding:clamp(12px,3vh,30px) 3px;font-weight:750}header svg{background:#00665d;border-radius:13px;width:44px;padding:6px}select{margin-left:auto;font-size:14px;font-weight:600;padding:9px;border:1px solid #bfd7d2;border-radius:12px;background:#ffffffaa}
+main{text-align:center;padding-bottom:20px}h1{font-size:clamp(28px,7vw,36px);letter-spacing:-1.4px;margin:1.6vh 0 5px}p{margin:4px 0 20px;color:#47636a;font-size:15px}
+article{background:white;padding:clamp(14px,4vw,24px);border-radius:26px;box-shadow:0 12px 40px #0e48451a;border:1px solid #daebe7}
+nav{background:#edf3f2;display:flex;padding:4px;border-radius:14px}nav button{flex:1;padding:10px;color:#53696b}nav .on{background:white;color:#00675e;box-shadow:0 2px 5px #143b381a}
+input{width:100%;text-align:center;border:0;outline:none;background:transparent;letter-spacing:.085em;font-size:clamp(32px,9.7vw,47px);font-weight:700;height:clamp(65px,11vh,98px);font-variant-numeric:tabular-nums;color:#103b40}input::placeholder{color:#afc5c4}input[type=search]{font-size:20px;letter-spacing:0;border-bottom:2px solid #078373;height:66px}
+#pad{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}#pad button{font-size:25px;background:#f3f7f7;height:clamp(44px,6.8vh,64px);border:1px solid #dfe9e8}#pad button:hover{background:#deefeb}#pad button:nth-child(10){font-size:15px;color:#00675e}#pad svg{vertical-align:middle}
+.primary{width:100%;margin-top:15px;background:#006c60;color:white;padding:16px;font-size:18px;display:flex;justify-content:center;align-items:center;gap:10px}
+footer{margin:19px auto;font-size:13px;color:#31575b;font-weight:600}
+#scene{position:fixed;bottom:0;left:0;width:100%;height:39vh;z-index:-1}
+#matches{max-height:44vh;overflow:auto;text-align:left}#matches button{display:block;text-align:left;padding:14px 6px;border-bottom:1px solid #ddd;width:100%;border-radius:0}small{display:block;margin-top:5px;font-weight:500}#hint{font-size:14px;margin-top:10px;color:#7c4410}
+#out{min-height:100svh;text-align:center;color:white;padding:28px 5vw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}#out>*{max-width:480px}#out h2{font-size:clamp(34px,9vw,52px);letter-spacing:-1.5px;line-height:1.05;margin:0}#out strong{font-size:clamp(32px,10vw,48px);letter-spacing:.05em}#out h3{font-size:22px;margin:5px 0}#out .primary{background:white;color:#102f38}#history{width:100%;font-size:17px}#history div{border-top:1px solid #fff6;padding:12px 0}#history b{display:block;font-size:26px}#symbol{width:84px;height:84px;border:5px solid;border-radius:50%;font-size:55px;font-weight:bold;line-height:72px}
+@media(max-height:730px){h1{margin:0}p{margin:2px 0 12px}header{padding:10px 0}article{padding:13px}footer{margin:10px}#pad{gap:6px}}
+header{justify-content:center;font-size:20px;letter-spacing:-.5px}
+footer{display:inline-block;background:#eef7f4e6;padding:7px 15px;border-radius:25px}
+#out{gap:14px;padding:20px 4vw}#out h2{font-size:clamp(30px,8vw,42px)}
+#history div{background:#0002;border:1px solid #fff6;border-radius:18px;padding:14px 8px;margin:7px 0}
+#history b{font-size:clamp(25px,7vw,34px);line-height:1.16;letter-spacing:-.7px}
+#history em{display:inline-block;font-style:normal;font-size:clamp(25px,7vw,32px);font-weight:800;background:white;color:#a40d22;border-radius:10px;padding:2px 14px;margin-top:9px}
+#history time{display:block;font-size:22px;font-weight:650;margin-top:7px}
+#symbol{width:52px;height:52px;line-height:44px;font-size:34px;border-width:4px}#scope{font-weight:700;font-size:18px}
+#out .primary{margin-top:0}#out small{font-size:13px}
+</style>
+<body>
+<div id="home">
+<svg id="scene" viewBox="0 0 1440 370" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="1190" cy="134" r="76" fill="#ffd58c"/>
+<path fill="#c9e6de" d="M0 84L94 39 186 112 245 89 416 196 680 230 833 193 960 142 1045 171 1280 78 1440 154V370H0"/>
+<path fill="#95cfc2" d="M0 121Q110 96 206 169T530 248L790 300 1120 180 1190 204 1440 86V370H0"/>
+<path fill="#55ae9e" d="M0 164Q152 206 260 271T720 346Q916 278 1090 255T1440 154V370H0"/>
+<path fill="#187970" d="M0 245Q165 263 364 370H0M815 370Q940 324 1110 317T1440 215V370"/>
+<path fill="#075950" d="M0 305L246 370H0M1100 370Q1270 328 1440 279V370"/>
+<path stroke="#467c77" fill="none" stroke-width="3" stroke-linecap="round" d="M240 39q12 -2 19 8q6 -12 18 -12M290 62q8 0 14 6q5 -8 14 -9"/>
+</svg>
+<header><svg viewBox="0 0 40 40" fill="none" stroke="white" stroke-width="2.6"><circle cx="10" cy="23" r="8"/><circle cx="30" cy="23" r="8"/><path d="M18 22q2 -3 4 0M2 22L6 9h5M38 22L34 9h-5"/></svg>Pensión 65 - Satipo</header>
+<main><h1>Consulta de lentes</h1><p>Verifica si la persona ya recibió lentes.</p>
+<article id="loadPanel">
+<svg viewBox="0 0 64 64" width="76" fill="none" stroke="#006c60" stroke-width="3" stroke-linejoin="round"><rect x="9" y="7" width="46" height="50" rx="7" fill="#e6f7f3"/><path d="M9 23h46M9 39h46M26 23v34M41 23v34M18 15h15"/></svg>
+<h2 style="margin:8px 0">Abre tu padrón</h2>
+<p>Selecciona el Excel de entregas para buscar por DNI o nombre.</p>
+<input id="excel" type="file" accept=".xlsx" hidden>
+<button id="choose" class="primary">Seleccionar Excel (.xlsx)</button>
+<small id="msg" role="status" style="margin:18px 0 6px">Los datos se leen solo en este dispositivo y se borran al cerrar o recargar la página.</small></article>
+<article hidden id="searchPanel"><nav><button id="dni" class="on">DNI</button><button id="nameBtn">Nombre</button></nav>
+<input id="q" aria-label="Número de DNI" inputmode="none" placeholder="00000000" autocomplete="off">
+<div id="pad"></div><div id="matches"></div><div role="status" id="hint" hidden></div>
+<button class="primary" id="go"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="9" r="7"/><path d="M14 14l7 7"/></svg>Consultar entrega</button><button id="clearFile" style="margin-top:14px;color:#00665d">Cerrar padrón</button></article>
+<footer>Elaborado por David García</footer></main></div>
+<section id="out" hidden role="status"><div id="symbol"></div><div id="scope">Pensión 65 - Satipo</div><h2 id="statusText"></h2><div><strong id="number"></strong><h3 id="person"></h3><span id="district"></span></div><div id="history"></div><button class="primary" id="again">Nueva consulta</button><button id="back">Volver a la búsqueda</button><small>Elaborado por David García</small></section>
+<script>
+let data=null
+// Lector local para el formato de Excel de Satipo.
+async function readExcel(file){
+ if(file.size>12000000)throw Error()
+ const buffer=await file.arrayBuffer(), view=new DataView(buffer)
+ const u=i=>view.getUint16(i,true),v=i=>view.getUint32(i,true)
+ const decoder=new TextDecoder(),parts={}
+ let end=buffer.byteLength-22
+ while(end>=0&&v(end)!==0x06054b50)end--
+ if(end<0)throw Error()
+ for(let j=0,pos=v(end+16);j<u(end+10);j++){
+   if(v(pos)!==0x02014b50)throw Error()
+   let len=u(pos+28),path=decoder.decode(buffer.slice(pos+46,pos+46+len))
+   if(['xl/sharedStrings.xml','xl/worksheets/sheet1.xml'].includes(path)){
+     let start=v(pos+42),offset=start+30+u(start+26)+u(start+28)
+     if(v(pos+24)>24000000)throw Error()
+     let raw=new Blob([buffer.slice(offset,offset+v(pos+20))])
+     parts[path]=u(pos+10)===0?await raw.text():await new Response(raw.stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()
+   }
+   pos+=46+len+u(pos+30)+u(pos+32)
+ }
+ const unescapeText=t=>t.replace(/&(#x[\da-f]+|#\d+|amp|quot|apos|lt|gt);/gi,(_,key)=>key.startsWith('#')?String.fromCodePoint(Number(key.slice(1).replace(/^x/,'0x'))):({amp:'&',quot:'"',apos:"'",lt:'<',gt:'>'})[key])
+ const stringOf=t=>[...t.matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/g)].map(m=>unescapeText(m[1])).join('').trim()
+ const strings=[...(parts['xl/sharedStrings.xml']||'').matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/g)].map(m=>stringOf(m[1]))
+ const db=Object.create(null)
+ let header=false
+ for(let row of parts['xl/worksheets/sheet1.xml'].matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)){
+   const cells={}
+   for(let [,attrs,body] of row[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)){
+     if(!body)continue
+     let col=attrs.match(/\br="([A-Z]+)/)?.[1],value=body.match(/<v>(.*?)<\/v>/)?.[1]||''
+     cells[col]=/\bt="s"/.test(attrs)?strings[Number(value)]:/inlineStr/.test(attrs)?stringOf(body):unescapeText(value)
+   }
+   let {A:date='',C:district='',D:name='',E:id='',F:s='',G:r='',H:size='',J:note=''}=cells
+   if(!header){header=norm(id)==='DNI'&&norm(s)==='SOL'&&norm(r)==='LECTURA';continue}
+   if(!id&&!name&&!s&&!r)continue
+   if(!/^\d{1,8}$/.test(id)||!name)throw Error()
+   id=id.padStart(8,'0')
+   if(/^\d{5}(\.\d+)?$/.test(date))date=new Date((Math.floor(+date)-25569)*86400000).toISOString().slice(0,10)
+   date=date.replace(/^(\d{1,2})[\/-](\d{1,2})[\/-](\d{4})$/,(_,d,m,y)=>[y,m.padStart(2,'0'),d.padStart(2,'0')].join('-'))
+   if(!/^\d{4}-\d\d-\d\d$/.test(date))throw Error()
+   if(![s,r].every(x=>['SI','NO',''].includes(norm(x))))throw Error()
+   let sun=norm(s)==='SI',read=norm(r)==='SI',negative=norm(note).includes('NO REC')
+   if(size==='-')size=''
+   const fix=t=>t.replaceAll('Ã“','Ó').replaceAll('Ã‘','Ñ')
+   ;(db[id]??=[]).push([fix(name),fix(district),date,sun,read,!sun&&!read&&!negative&&!!size,negative,size])
+ }
+ if(!Object.keys(db).length)throw Error()
+ for(let rows of Object.values(db))rows.sort((a,b)=>b[2].localeCompare(a[2]))
+ return db
+}
+const $=id=>document.getElementById(id),q=$('q'),pad=$('pad'),matches=$('matches')
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().trim()
+let names=false
+function hint(t=''){$('hint').textContent=t;$('hint').hidden=!t}
+function update(){
+ hint();matches.replaceChildren()
+ if(!names){q.value=q.value.replace(/\D/g,'').slice(0,8);return}
+ let term=norm(q.value)
+ if(term.length<2)return hint('Escribe al menos dos letras.')
+ let list=Object.keys(data).filter(i=>data[i].some(a=>term.split(/\s+/).every(w=>norm(a[0]).includes(w))))
+ if(!list.length)return hint('Sin coincidencias. Verifica el DNI.')
+ if(list.length>30)hint('Se muestran 30 de '+list.length+'. Agrega otro apellido.')
+ for(let i of list.slice(0,30)){
+ let b=document.createElement('button'),s=document.createElement('small')
+ b.textContent=data[i][0][0];s.textContent='DNI '+i+' · '+data[i][0][1];b.append(s);b.onclick=()=>show(i);matches.append(b)
+ }
+}
+function mode(n){
+ names=n;q.value='';pad.hidden=$('go').hidden=n
+ q.type=n?'search':'text';q.inputMode=n?'text':'none';q.placeholder=n?'Apellidos o nombres':'00000000'
+ q.setAttribute('aria-label',n?'Apellidos o nombres':'Número de DNI')
+ $('dni').classList.toggle('on',!n);$('nameBtn').classList.toggle('on',n);update();q.focus()
+}
+$('dni').onclick=()=>mode(false);$('nameBtn').onclick=()=>mode(true);q.oninput=update
+for(let k of [...'123456789','Limpiar','0','Borrar']){
+ const b=document.createElement('button');b.textContent=k
+ if(k==='Borrar'){b.setAttribute('aria-label',k);b.innerHTML='<svg width="28" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12L10 3H26V21H10Z M14 8L22 16M22 8L14 16"/></svg>'}
+ b.onclick=()=>{q.value=k==='Limpiar'?'':k==='Borrar'?q.value.slice(0,-1):q.value+k;update()};pad.append(b)
+}
+$('go').onclick=()=>q.value.length===8?show(q.value):hint('Ingresa los 8 dígitos del DNI.')
+document.addEventListener('keydown',e=>{
+ if(!data)return
+ if(!$('out').hidden){if(e.key==='Escape')reset(true);return}
+ if(names||e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.key==='Enter'&&[q,document.body].includes(e.target))$('go').click()
+ if(e.target!==q&&(/^\d$/.test(e.key)||e.key==='Backspace')){e.preventDefault();q.value=e.key==='Backspace'?q.value.slice(0,-1):q.value+e.key;update()}
+})
+function check(i){
+ let rows=data[i]||[],yes=rows.filter(a=>a[3]||a[4])
+ return {rows,yes,state:yes.length?0:rows.some(a=>a[5])?2:1}
+}
+function show(i){
+ let {rows,yes,state}=check(i),h=$('history')
+ document.activeElement.blur();$('home').hidden=true;$('out').hidden=false
+ document.body.style.background=['#c3152c','#007946','#915400'][state]
+ $('symbol').textContent=['!','✓','?'][state]
+ $('statusText').textContent=['Ya recibió lentes','Sin entrega registrada','Verificar entrega'][state]
+ $('number').textContent=i;$('person').textContent=rows[0]?.[0]||'DNI fuera de la base';$('district').textContent=rows[0]?.[1]||''
+ h.replaceChildren()
+ let groups=new Map()
+ for(let a of yes){
+   let date=a[2], g=groups.get(date)||{sun:false,reading:false,sizes:new Set()}
+   g.sun ||= a[3];g.reading ||= a[4]
+   if(a[4]&&a[7])g.sizes.add(a[7])
+   groups.set(date,g)
+ }
+ for(let [date,g] of groups){
+   let div=document.createElement('div'),title=document.createElement('b'),time=document.createElement('time')
+   title.textContent='Se entregaron lentes de '+(g.sun&&g.reading?'sol y de lectura':g.sun?'sol':'lectura')
+   div.append(title)
+   if(g.sizes.size){
+     let size=document.createElement('em')
+     size.textContent=(g.sizes.size>1?'Medidas de lectura: ':'Medida de lectura: ')+[...g.sizes].join(' y ')
+     div.append(size)
+   }
+   time.dateTime=date;time.textContent=date.split('-').reverse().join('/');div.append(time);h.append(div)
+ }
+ if(state===2)h.textContent='Hay una medida anotada, pero falta confirmar la entrega.'
+ else if(!rows.length)h.textContent='Confirma el número. Este DNI no figura en el Excel.'
+ else if(state===1)h.textContent='El Excel indica que no recibió lentes.'
+ if(state!==2&&rows.some(a=>a[5]))h.append('Hay otra anotación con medida sin confirmar.')
+ window.scrollTo(0,0)
+}
+function reset(clear){
+ $('home').hidden=false;$('out').hidden=true;document.body.style.background=''
+ if(clear)mode(false);else q.focus()
+ window.scrollTo(0,0)
+}
+$('again').onclick=()=>reset(true);$('back').onclick=()=>reset(false)
+
+$('choose').onclick=()=>$('excel').click()
+$('clearFile').onclick=()=>location.reload()
+$('excel').onchange=async e=>{
+ const file=e.target.files[0]
+ if(!file)return
+ $('choose').disabled=true
+ $('msg').textContent='Leyendo el padrón…'
+ try{
+   data=await readExcel(file)
+   $('loadPanel').hidden=true
+   $('searchPanel').hidden=false
+   $('clearFile').textContent=Object.keys(data).length.toLocaleString('es-PE')+' DNI · Cerrar padrón'
+   mode(false)
+ }catch{
+   data=null
+   $('msg').textContent='No se pudo leer el padrón. Usa un navegador actualizado y revisa el formato .xlsx de Satipo, con DNI en E, Sol en F y Lectura en G.'
+ }finally{e.target.value='';$('choose').disabled=false}
+}
+</script>
+</body></html>
